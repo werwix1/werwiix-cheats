@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход / Регистрация — werwiix&cheats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">werwiix&<span>cheats</span></a>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="auth.html" class="active">Войти</a>
+            </div>
+            <a href="auth.html" class="btn btn-primary">Регистрация</a>
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <h2 id="form-title">Регистрация</h2>
+        <form id="auth-form">
+            <div class="form-group">
+                <label for="username">Имя пользователя</label>
+                <input type="text" id="username" placeholder="Введите имя" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Введите email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" placeholder="Введите пароль" required>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submit-btn">Зарегистрироваться</button>
+        </form>
+        <p class="auth-switch">
+            <span id="switch-text">Уже есть аккаунт?</span> 
+            <a href="#" id="switch-link">Войти</a>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
