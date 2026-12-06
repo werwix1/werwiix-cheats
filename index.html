@@ -22,16 +22,14 @@
         </div>
     </nav>
 
-    <!-- НОВАЯ 3D ЗАСТАВКА -->
+    <!-- 3D Заставка -->
     <section class="hero-3d">
-        <!-- Плавающие 3D объекты на фоне -->
         <div class="floating-objects">
             <div class="float-item cube-1"></div>
             <div class="float-item cube-2"></div>
             <div class="float-item cube-3"></div>
             <div class="float-item cube-4"></div>
         </div>
-
         <div class="container hero-content">
             <h1>Играй по своим правилам</h1>
             <p>Визуальный клиент нового поколения. Максимальный FPS, шейдеры и стиль.</p>
@@ -42,13 +40,12 @@
         </div>
     </section>
 
-    <!-- Возможности -->
-    <section class="features" id="features" style="background-color: #f8faff;">
+    <!-- Секция возможностей -->
+    <section class="features" id="features" style="background-color: var(--white);">
         <div class="container">
             <h2 class="section-title">Всё для комфортной игры</h2>
             <p class="section-subtitle">werwiix&visuals объединяет клиент, конфиги и сообщество в одну экосистему</p>
             <div class="features-grid">
-                <!-- Карточки (оставил как было, они уже стильные) -->
                 <div class="feature-card">
                     <div class="feature-icon">🎮</div>
                     <h3>Игровой клиент</h3>
@@ -69,11 +66,118 @@
                     <h3>Шейдеры</h3>
                     <p>Поддержка Iris Shaders для красивой графики без потери производительности.</p>
                 </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Обновления</h3>
+                    <p>Регулярные обновления клиента и поддержка популярных версий Minecraft.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Безопасность</h3>
+                    <p>Только легальные моды, разрешенные на большинстве серверов.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Остальные секции (статистика, тарифы, FAQ) оставляем без изменений, они уже работают -->
+    <!-- Статистика -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>120+</h3>
+                <p>Обновлений</p>
+            </div>
+            <div class="stat-item">
+                <h3>98%</h3>
+                <p>Довольных клиентов</p>
+            </div>
+            <div class="stat-item">
+                <h3>438,044</h3>
+                <p>Пользователей</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Поддержка</p>
+            </div>
+        </div>
+    </section>
 
+    <!-- Тарифы -->
+    <section class="pricing" id="pricing" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Выбери свой уровень</h2>
+            <p class="section-subtitle">Один клиент. Все функции. Выбери период доступа.</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>На 30 дней</h3>
+                    <p>Отлично для старта</p>
+                    <div class="price">199 ₽</div>
+                    <ul>
+                        <li>Все функции клиента</li>
+                        <li>Обновления в период подписки</li>
+                        <li>Стандартная поддержка</li>
+                    </ul>
+                    <a href="auth.html" class="btn btn-secondary">Выбрать</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Популярный</div>
+                    <h3>На СЕЗОН</h3>
+                    <p>90 дней доступа</p>
+                    <div class="price">349 ₽ <span>≈ 116 ₽/мес</span></div>
+                    <ul>
+                        <li>Все функции клиента</li>
+                        <li>Обновления в период подписки</li>
+                        <li>Стандартная поддержка</li>
+                    </ul>
+                    <a href="auth.html" class="btn btn-primary">Выбрать</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Навсегда</h3>
+                    <p>Пожизненная лицензия</p>
+                    <div class="price">949 ₽</div>
+                    <ul>
+                        <li>Все функции клиента</li>
+                        <li>Пожизненные обновления</li>
+                        <li>Приоритетная поддержка 24/7</li>
+                    </ul>
+                    <a href="auth.html" class="btn btn-secondary">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h2 class="section-title">Частые вопросы</h2>
+            <div class="faq-item">
+                <h3>Для каких версий Minecraft клиент?</h3>
+                <p>Minecraft Java Edition 1.20.4 (и выше) на загрузчике Fabric. Версия выбирается в лаунчере перед запуском.</p>
+            </div>
+            <div class="faq-item">
+                <h3>На какой системе работает?</h3>
+                <p>Windows 10 и 11 (64-bit). Также может работать на MacOS и Linux при наличии Java.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Можно ли играть на серверах? Забанят ли меня?</h3>
+                <p>Клиент использует только легальные моды (Sodium, Iris и др.), которые разрешены на большинстве серверов. Однако всегда проверяйте правила конкретного сервера.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Можно ли получить возврат?</h3>
+                <p>Да, если подписка не использовалась: отправьте запрос в течение 7 дней, возврат занимает до 10 рабочих дней.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Как происходит покупка?</h3>
+                <p>Вы выбираете тариф, оплачиваете удобным способом, лицензия автоматически привязывается к аккаунту.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 werwiix&visuals. Все права защищены.</p>
+        </div>
+    </footer>
 </body>
 </html>
